@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:24:41.786Z",
+  "generatedAt": "2026-12-30T00:38:32.340Z",
   "errors": [],
   "items": [
     {
@@ -64,6 +64,33 @@
       "displayDate": "2026/5/4に公開",
       "url": "https://ju-nn.github.io/nigemiti-xlsx/",
       "pinned": true
+    },
+    {
+      "source": "note",
+      "title": "だれも僕の仕事に興味がない部屋で",
+      "kind": "",
+      "summary": "在宅で仕事をしていると、キーボードの上を猫が普通に横切っていく。 保護猫の姉妹が2匹いて、茶白がひなた、キジ白がよぞらという名前だ。会議の途中に後ろで走り回ることもある。こっちが仕事をしている...",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/353795011/rectangle_large_type_2_61e37e9b170e2eb5f15198a584b6227b.jpeg?width=800",
+      "fullImageUrl": "https://assets.st-note.com/production/uploads/images/353795011/rectangle_large_type_2_61e37e9b170e2eb5f15198a584b6227b.jpeg?width=800",
+      "publishedAt": "2026-12-29T11:03:04.000Z",
+      "takenAt": null,
+      "camera": "",
+      "lensModel": "",
+      "aperture": "",
+      "exposureTime": "",
+      "iso": "",
+      "focalLength": "",
+      "focalLength35mm": "",
+      "hashtags": [
+        "#エッセイ",
+        "#在宅ワーク",
+        "#猫のいる暮らし",
+        "#リクガメ",
+        "#ビカクシダ"
+      ],
+      "displayDate": "2026/12/29に公開",
+      "url": "https://note.com/reilst/n/n47c748b73aa3",
+      "pinned": false
     },
     {
       "source": "note",
@@ -360,33 +387,6 @@
       ],
       "displayDate": "2026/12/21に公開",
       "url": "https://note.com/reilst/n/n10bbf9b160f7",
-      "pinned": false
-    },
-    {
-      "source": "note",
-      "title": "仮に3,000万円あったとしても、「もう十分」とは思えない気がする",
-      "kind": "",
-      "summary": "仮に、資産が3,000万円あったとして。そこまで貯まったら「もう十分だな」と思えるのかっていうのを、たまにぼんやり考えることがあります。 続きをみる",
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/353242271/rectangle_large_type_2_5599b1f579b99b167625796e0369594a.jpeg?width=800",
-      "fullImageUrl": "https://assets.st-note.com/production/uploads/images/353242271/rectangle_large_type_2_5599b1f579b99b167625796e0369594a.jpeg?width=800",
-      "publishedAt": "2026-12-21T07:35:32.000Z",
-      "takenAt": null,
-      "camera": "",
-      "lensModel": "",
-      "aperture": "",
-      "exposureTime": "",
-      "iso": "",
-      "focalLength": "",
-      "focalLength35mm": "",
-      "hashtags": [
-        "#資産形成",
-        "#インデックス投資",
-        "#サイドFIRE",
-        "#セミリタイア",
-        "#お金の不安"
-      ],
-      "displayDate": "2026/12/21に公開",
-      "url": "https://note.com/reilst/n/na555c2ad8676",
       "pinned": false
     },
     {
