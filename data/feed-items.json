@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:28:13.249Z",
+  "generatedAt": "2027-01-01T00:36:48.854Z",
   "errors": [],
   "items": [
     {
@@ -64,6 +64,33 @@
       "displayDate": "2026/5/4に公開",
       "url": "https://ju-nn.github.io/nigemiti-xlsx/",
       "pinned": true
+    },
+    {
+      "source": "note",
+      "title": "3000円分働きたくない僕と、何もしない時間",
+      "kind": "",
+      "summary": "ひなたを撫でながら、なんで僕ってこんなに欲しい物がないんだろうって、たまに自分に聞いてみる。 答えはだいたい「分からない」なんですよね。自分で聞いといて、それで終わってしまう。 続きをみる",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/354366058/rectangle_large_type_2_11ab098fd52fb3de938eab067d3dbb06.jpeg?width=800",
+      "fullImageUrl": "https://assets.st-note.com/production/uploads/images/354366058/rectangle_large_type_2_11ab098fd52fb3de938eab067d3dbb06.jpeg?width=800",
+      "publishedAt": "2026-12-31T11:02:56.000Z",
+      "takenAt": null,
+      "camera": "",
+      "lensModel": "",
+      "aperture": "",
+      "exposureTime": "",
+      "iso": "",
+      "focalLength": "",
+      "focalLength35mm": "",
+      "hashtags": [
+        "#エッセイ",
+        "#暮らし",
+        "#節約",
+        "#猫のいる暮らし",
+        "#何もしない時間"
+      ],
+      "displayDate": "2026/12/31に公開",
+      "url": "https://note.com/reilst/n/nad5ef6b6a07e",
+      "pinned": false
     },
     {
       "source": "note",
@@ -360,33 +387,6 @@
       ],
       "displayDate": "2026/12/21に公開",
       "url": "https://note.com/reilst/n/n2735f2b9f084",
-      "pinned": false
-    },
-    {
-      "source": "note",
-      "title": "「なりたい」と「やりたい」はたぶん別物で、僕は一回それでコケた",
-      "kind": "",
-      "summary": "「好きなことを仕事にしよう」という言葉は、たぶん人生で100回くらい聞いてきた気がします。本屋さんの棚を眺めていても、ネットを見ていても、だいたいどこかに置いてある定番のフレーズかなと。 で、...",
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/353507096/rectangle_large_type_2_6eedf3e685fd384422e33e0adf0efeed.jpeg?width=800",
-      "fullImageUrl": "https://assets.st-note.com/production/uploads/images/353507096/rectangle_large_type_2_6eedf3e685fd384422e33e0adf0efeed.jpeg?width=800",
-      "publishedAt": "2026-12-21T17:35:04.000Z",
-      "takenAt": null,
-      "camera": "",
-      "lensModel": "",
-      "aperture": "",
-      "exposureTime": "",
-      "iso": "",
-      "focalLength": "",
-      "focalLength35mm": "",
-      "hashtags": [
-        "#キャリア",
-        "#エンジニア",
-        "#セミリタイア",
-        "#好きを仕事に",
-        "#ゆるセミリタイア"
-      ],
-      "displayDate": "2026/12/21に公開",
-      "url": "https://note.com/reilst/n/n4d6c8bb941e2",
       "pinned": false
     },
     {
